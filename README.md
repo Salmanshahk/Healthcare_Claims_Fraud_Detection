@@ -64,6 +64,7 @@ All data processing, SQL operations, and machine learning workflows were execute
 
 # Project Structure
 
+```text
 Healthcare_Fraud_Detection/
 │
 ├── notebooks/
@@ -185,3 +186,4 @@ Actual healthcare fraud investigations require additional validation, domain exp
 Author: Salman Shaheer K
 
 Project Domain: Healthcare Analytics | Data Analytics | Machine Learning | Fraud Detection
+```
