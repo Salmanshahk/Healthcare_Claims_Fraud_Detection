@@ -29,15 +29,14 @@ These findings highlight the importance of billing behavior, patient utilization
 ## Technology Stack
 
 Technology Purpose
-Python Data preprocessing, analysis, and machine learning
-Pandas & NumPy Data manipulation and numerical computation
-Scikit-learn Model development and evaluation
-XGBoost Gradient boosting classification
-SHAP Model explainability and feature importance
-SQL / SQLite Relational database design and analytical queries
-Jupyter Notebook Reproducible analytical workflows
-Power BI Interactive fraud analytics dashboard
-Dataset
+
+- Python - Data preprocessing, analysis, and machine learning
+- Pandas & NumPy - Data manipulation and numerical computation
+- Scikit-learn - Model development and evaluation
+- XGBoost - Gradient boosting classification
+- SHAP - Model explainability and feature importance
+- SQL / SQLite - Relational database design and analytical queries
+- Jupyter Notebook - Reproducible analytical workflows
 
 Source: Healthcare Provider Fraud Detection Analysis – Kaggle
 
@@ -52,9 +51,9 @@ The data is aggregated at the healthcare provider level to support fraud classif
 
 Note: Raw dataset files are not included in this repository due to their size. They can be downloaded directly from the Kaggle source linked above.
 
-Development Environment
+### Development Environment
 
-The project was developed using the following environment:
+#### The project was developed using the following environment:
 
 Operating System: Ubuntu 24.04 running on WSL 2
 Development Environment: Visual Studio Code on Windows
@@ -63,8 +62,8 @@ Remote Connectivity: Windows VS Code connected to the Ubuntu environment through
 
 All data processing, SQL operations, and machine learning workflows were executed within the Ubuntu environment to maintain a consistent development setup.
 
-Project Structure
-text
+# Project Structure
+
 Healthcare_Fraud_Detection/
 │
 ├── notebooks/
@@ -92,22 +91,24 @@ Healthcare_Fraud_Detection/
 ├── .gitignore
 └── README.md
 
-Machine Learning Results
+## Machine Learning Results
 
 Two supervised machine learning models were developed and evaluated using provider-level aggregated features.
 
-Model Performance
+### Model Performance
+
 Model AUC-ROC
-Random Forest 0.955
-XGBoost 0.958
+
+- Random Forest 0.955
+- XGBoost 0.958
 
 XGBoost was selected as the final classification model based on its superior AUC-ROC performance.
 
-Model Explainability
+## Model Explainability
 
 SHAP (SHapley Additive exPlanations) was used to interpret model predictions and identify the features contributing most significantly to fraud classification.
 
-The three most influential predictors were:
+## The three most influential predictors were:
 
 Total Billing Amount – Overall financial volume associated with a provider.
 Claims per Patient – Average number of claims submitted per beneficiary.
@@ -115,7 +116,7 @@ Average Hospital Stay – Average inpatient stay duration associated with claims
 
 This explainability analysis provides additional insight into the billing characteristics associated with potentially fraudulent provider behavior.
 
-SQL Analysis
+## SQL Analysis
 
 A relational SQLite database was designed to support structured querying and analytical exploration of healthcare claims data.
 
@@ -127,14 +128,6 @@ Average claim metrics segmented by fraud classification.
 State-level fraud distribution and concentration.
 
 The results of these SQL queries were subsequently used to support the development of the Power BI dashboard.
-
-Power BI Dashboard
-
-An interactive, four-page Power BI dashboard was developed to communicate the project's findings and provide an accessible view of healthcare fraud patterns.
-
-The dashboard integrates processed datasets and analytical outputs generated through Python and SQL.
-
-The visualization layer supports exploration of provider-level billing behavior, claims distribution, geographic fraud patterns, and machine learning feature importance.
 
 How to Run the Project
 
@@ -173,22 +166,22 @@ Order Notebook Description
 
 The notebooks generate the analytical outputs and CSV files used in the final reporting and Power BI dashboard.
 
-Project Objectives
+## Project Objectives
 
 This project demonstrates the practical application of data analytics and machine learning in healthcare fraud detection, including:
 
-Processing and analyzing large-scale healthcare claims datasets.
-Designing relational databases and performing SQL-based analysis.
-Engineering meaningful provider-level predictive features.
-Developing and evaluating classification models using XGBoost and Random Forest.
-Applying SHAP for interpretable machine learning.
-Translating analytical findings into an interactive Power BI dashboard.
-Disclaimer
+- Processing and analyzing large-scale healthcare claims datasets.
+- Designing relational databases and performing SQL-based analysis.
+- Engineering meaningful provider-level predictive features.
+- Developing and evaluating classification models using XGBoost and Random Forest.
+- Applying SHAP for interpretable machine learning.
+
+### Disclaimer:-
 
 This project is developed for educational and analytical purposes. Model predictions indicate potential fraud patterns and should not be interpreted as definitive evidence of fraudulent activity.
 
 Actual healthcare fraud investigations require additional validation, domain expertise, and appropriate regulatory review.
 
-Author: [Your Name]
+Author: Salman Shaheer K
 
 Project Domain: Healthcare Analytics | Data Analytics | Machine Learning | Fraud Detection
